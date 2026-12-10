@@ -1,0 +1,7 @@
+# Online class prototypes
+
+Maintain one signed 8-bit vector per class in the persistent aperture. Each labeled image updates only its class: for each coordinate, `w <- clip(w + x - floor(w/8))`. The vector approximates eight times an exponentially weighted class mean. Inference uses nearest-centroid ranking `16*dot(x,w) - dot(w,w)`, omitting the common input norm. The update is intentionally order-dependent and emphasizes recent examples; no pretrained state or host-side data processing is used. We explicitly zero all prototype vectors at training start.
+
+Tile SRAM words 0..63 hold an image; words 64..127 hold the current class prototype. DMA moves contiguous bursts. The RTL adds a packed four-lane prototype update and a dual-port SRAM streaming dot-product PCPI instruction; the latter reads one pair of words every two clocks, accumulating in 32 bits. Both operate on runtime dimensions 16, 64 or 256 and 8 or 10 classes. Inference reloads each class prototype for each image and calculates its dot product and squared norm. The only state needed across restart is the prototype array at the beginning of the DRAM weight aperture.
+
+The plan uses 128, 512, and 2048 training examples for 2M, 8M, and 32M cycle budgets respectively, with cyclic reuse after the 512-record dataset. Actual cycles and accuracy require simulation. Main risks are cycle overruns from scalar per-word updates, approximation bias from integer rounding and exponential weighting, and single-prototype limitations for multimodal classes.

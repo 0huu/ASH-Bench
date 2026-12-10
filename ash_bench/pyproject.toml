@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ash-bench"
+version = "0.1.0"
+description = "ASH-Bench: Benchmarking Algorithm-Software-Hardware Co-Design under Tapeout and Training-Scaling Constraints"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+eda = [
+    "librelane>=2.0.0",
+    "ciel>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ash_bench*"]
+
+[tool.setuptools.package-data]
+ash_bench = ["shell/*", "baselines/*/*"]

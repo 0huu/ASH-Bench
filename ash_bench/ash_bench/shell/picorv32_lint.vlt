@@ -1,0 +1,4 @@
+`verilator_config
+// Only third-party CPU style warnings; candidate RTL retains full lint checks.
+lint_off -rule BLKSEQ -file "*/pythondata_cpu_picorv32/verilog/picorv32.v"
+lint_off -rule GENUNNAMED -file "*/pythondata_cpu_picorv32/verilog/picorv32.v"

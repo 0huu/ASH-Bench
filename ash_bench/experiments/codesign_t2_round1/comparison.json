@@ -1,0 +1,727 @@
+{
+  "mode": "cycle_budget_codesign_pilot_NOT_physical_score",
+  "rows": [
+    {
+      "candidate": "baseline",
+      "qualified": true,
+      "proxy_score": 17.939814814814813,
+      "budget_points": [
+        {
+          "budget_cycles": 2000000,
+          "valid": true,
+          "mean_accuracy": 0.15,
+          "q": 0.05555555555555554
+        },
+        {
+          "budget_cycles": 8000000,
+          "valid": true,
+          "mean_accuracy": 0.25,
+          "q": 0.16666666666666666
+        },
+        {
+          "budget_cycles": 32000000,
+          "valid": true,
+          "mean_accuracy": 0.3958333333333333,
+          "q": 0.32870370370370366
+        }
+      ],
+      "controls": {
+        "normal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.25
+        },
+        "no_train": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.08333333333333333
+        },
+        "frozen_weights": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.08333333333333333
+        },
+        "destroyed_signal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.11458333333333333
+        }
+      },
+      "errors": null,
+      "gates": {
+        "passed": true,
+        "static_errors": [],
+        "firmware": {
+          "passed": true,
+          "bytes": 2484
+        },
+        "lint": true,
+        "structural": {
+          "passed": true,
+          "latches": 0,
+          "loops": 0
+        },
+        "xprop": {
+          "passed": true,
+          "cycles": 4000
+        },
+        "build": true,
+        "programming_checks": [
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              16,
+              1,
+              16,
+              2
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 149372,
+              "dram_row_acts": 597,
+              "dram_read_beats": 4418,
+              "dram_write_beats": 116
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 26891,
+              "dram_row_acts": 91,
+              "dram_read_beats": 497,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "5f545ba6089c28d6707372fbdc46204a0d941f8b4fac07dbd6f392b253602284",
+            "weights_changed": true,
+            "dim": 16,
+            "classes": 8
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              64,
+              1,
+              16,
+              2
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 401539,
+              "dram_row_acts": 1043,
+              "dram_read_beats": 7270,
+              "dram_write_beats": 480
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 70241,
+              "dram_row_acts": 197,
+              "dram_read_beats": 1617,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "86c3d256708448786fc669242f0232dfa7d4cf5810b30d86c967a7ebbad34a0c",
+            "weights_changed": true,
+            "dim": 64,
+            "classes": 10
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              256,
+              1,
+              16,
+              2
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 1428326,
+              "dram_row_acts": 3083,
+              "dram_read_beats": 17859,
+              "dram_write_beats": 1856
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 256629,
+              "dram_row_acts": 685,
+              "dram_read_beats": 5841,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "0159f438544813659a4a6d437ebdfd63428e9981fbb52c748a579a6c8a2ac632",
+            "weights_changed": true,
+            "dim": 256,
+            "classes": 10
+          }
+        ]
+      },
+      "failed_runs": 0,
+      "train_cycles_8M": 5696141,
+      "infer_cycles_8M": 5084274.666666667,
+      "train_cycles_32M": 22195990,
+      "infer_cycles_32M": 5085035.333333333
+    },
+    {
+      "candidate": "luna",
+      "qualified": true,
+      "proxy_score": 38.48379629629629,
+      "budget_points": [
+        {
+          "budget_cycles": 2000000,
+          "valid": true,
+          "mean_accuracy": 0.4041666666666666,
+          "q": 0.33796296296296285
+        },
+        {
+          "budget_cycles": 8000000,
+          "valid": true,
+          "mean_accuracy": 0.4666666666666666,
+          "q": 0.40740740740740733
+        },
+        {
+          "budget_cycles": 32000000,
+          "valid": true,
+          "mean_accuracy": 0.4479166666666667,
+          "q": 0.38657407407407407
+        }
+      ],
+      "controls": {
+        "normal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.4666666666666667
+        },
+        "no_train": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.09375
+        },
+        "frozen_weights": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.09375
+        },
+        "destroyed_signal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.14166666666666666
+        }
+      },
+      "errors": null,
+      "gates": {
+        "passed": true,
+        "static_errors": [],
+        "firmware": {
+          "passed": true,
+          "bytes": 880
+        },
+        "lint": true,
+        "structural": {
+          "passed": true,
+          "latches": 0,
+          "loops": 0
+        },
+        "xprop": {
+          "passed": true,
+          "cycles": 4000
+        },
+        "build": true,
+        "programming_checks": [
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              16,
+              1,
+              16,
+              0
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 43504,
+              "dram_row_acts": 903,
+              "dram_read_beats": 855,
+              "dram_write_beats": 536
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 22677,
+              "dram_row_acts": 553,
+              "dram_read_beats": 623,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "09d5b6bffaf9e404a541817a5554789e5c58441971c087e3921f470b65f30b88",
+            "weights_changed": true,
+            "dim": 16,
+            "classes": 8
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              64,
+              1,
+              16,
+              0
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 175952,
+              "dram_row_acts": 3573,
+              "dram_read_beats": 2907,
+              "dram_write_beats": 2330
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 93269,
+              "dram_row_acts": 2655,
+              "dram_read_beats": 2671,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.25,
+            "predictions_sha256": "73e964d55df8b71030db5229748597fd77132d93ed302d771e35afe0e086bda8",
+            "weights_changed": true,
+            "dim": 64,
+            "classes": 10
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              256,
+              1,
+              16,
+              0
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 689862,
+              "dram_row_acts": 14475,
+              "dram_read_beats": 10972,
+              "dram_write_beats": 9242
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 354723,
+              "dram_row_acts": 10571,
+              "dram_read_beats": 10351,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "04abc8821a06e5a30937967d11ad10221cb5ac3b5273e434f1284ee87129a061",
+            "weights_changed": true,
+            "dim": 256,
+            "classes": 10
+          }
+        ]
+      },
+      "failed_runs": 0,
+      "train_cycles_8M": 7586165.333333333,
+      "infer_cycles_8M": 7066249.666666667,
+      "train_cycles_32M": 10633140.333333334,
+      "infer_cycles_32M": 7066249.666666667
+    },
+    {
+      "candidate": "terra",
+      "qualified": true,
+      "proxy_score": 34.49074074074074,
+      "budget_points": [
+        {
+          "budget_cycles": 2000000,
+          "valid": true,
+          "mean_accuracy": 0.3979166666666667,
+          "q": 0.33101851851851855
+        },
+        {
+          "budget_cycles": 8000000,
+          "valid": true,
+          "mean_accuracy": 0.4145833333333333,
+          "q": 0.34953703703703703
+        },
+        {
+          "budget_cycles": 32000000,
+          "valid": true,
+          "mean_accuracy": 0.4145833333333333,
+          "q": 0.34953703703703703
+        }
+      ],
+      "controls": {
+        "normal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.4145833333333333
+        },
+        "no_train": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.08541666666666667
+        },
+        "frozen_weights": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.08541666666666667
+        },
+        "destroyed_signal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.09166666666666666
+        }
+      },
+      "errors": null,
+      "gates": {
+        "passed": true,
+        "static_errors": [],
+        "firmware": {
+          "passed": true,
+          "bytes": 1112
+        },
+        "lint": true,
+        "structural": {
+          "passed": true,
+          "latches": 0,
+          "loops": 0
+        },
+        "xprop": {
+          "passed": true,
+          "cycles": 3078
+        },
+        "build": true,
+        "programming_checks": [
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              16,
+              1,
+              16,
+              3
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 12133,
+              "dram_row_acts": 76,
+              "dram_read_beats": 337,
+              "dram_write_beats": 96
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 14670,
+              "dram_row_acts": 71,
+              "dram_read_beats": 426,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.25,
+            "predictions_sha256": "dc38265fd47b396521ae48167c6dc80bcf9ebe18e4d7a970b391c9db02250aa0",
+            "weights_changed": true,
+            "dim": 16,
+            "classes": 8
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              64,
+              1,
+              16,
+              3
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 21438,
+              "dram_row_acts": 94,
+              "dram_read_beats": 721,
+              "dram_write_beats": 416
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 23821,
+              "dram_row_acts": 88,
+              "dram_read_beats": 1546,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "19d4a6988b8dde60919d8d35cc47c2df90fd9678c543c32a5395e2e289357baf",
+            "weights_changed": true,
+            "dim": 64,
+            "classes": 10
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              256,
+              1,
+              16,
+              3
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 70971,
+              "dram_row_acts": 174,
+              "dram_read_beats": 2257,
+              "dram_write_beats": 1664
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 69194,
+              "dram_row_acts": 155,
+              "dram_read_beats": 5770,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "71b5ecd81c2afc2819931badfa7af797e92b9db40ccce9c7ceeb59275c973267",
+            "weights_changed": true,
+            "dim": 256,
+            "classes": 10
+          }
+        ]
+      },
+      "failed_runs": 0,
+      "train_cycles_8M": 2005363,
+      "infer_cycles_8M": 1350333,
+      "train_cycles_32M": 7995769,
+      "infer_cycles_32M": 1350369
+    },
+    {
+      "candidate": "sol",
+      "qualified": true,
+      "proxy_score": 53.06712962962964,
+      "budget_points": [
+        {
+          "budget_cycles": 2000000,
+          "valid": true,
+          "mean_accuracy": 0.58125,
+          "q": 0.5347222222222223
+        },
+        {
+          "budget_cycles": 8000000,
+          "valid": true,
+          "mean_accuracy": 0.5750000000000001,
+          "q": 0.5277777777777779
+        },
+        {
+          "budget_cycles": 32000000,
+          "valid": true,
+          "mean_accuracy": 0.5791666666666667,
+          "q": 0.5324074074074074
+        }
+      ],
+      "controls": {
+        "normal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.575
+        },
+        "no_train": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.09999999999999999
+        },
+        "frozen_weights": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.09999999999999999
+        },
+        "destroyed_signal": {
+          "completed": 3,
+          "total": 3,
+          "mean_accuracy": 0.11041666666666666
+        }
+      },
+      "errors": null,
+      "gates": {
+        "passed": true,
+        "static_errors": [],
+        "firmware": {
+          "passed": true,
+          "bytes": 1908
+        },
+        "lint": true,
+        "structural": {
+          "passed": true,
+          "latches": 0,
+          "loops": 0
+        },
+        "xprop": {
+          "passed": true,
+          "cycles": 4000
+        },
+        "build": true,
+        "programming_checks": [
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              16,
+              1,
+              16,
+              1
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 16460,
+              "dram_row_acts": 88,
+              "dram_read_beats": 1563,
+              "dram_write_beats": 170
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 22185,
+              "dram_row_acts": 78,
+              "dram_read_beats": 1520,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.375,
+            "predictions_sha256": "3e244b9452844d6531d62e34a237e24b1a0e09c1a827227509ab55a98804ae13",
+            "weights_changed": true,
+            "dim": 16,
+            "classes": 8
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              64,
+              1,
+              16,
+              1
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 19476,
+              "dram_row_acts": 101,
+              "dram_read_beats": 1950,
+              "dram_write_beats": 182
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 24580,
+              "dram_row_acts": 83,
+              "dram_read_beats": 1631,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.125,
+            "predictions_sha256": "a45e95be54a3a2551b437d170ebeb82273c34101d5c1450587b7e3bb9078ecbe",
+            "weights_changed": true,
+            "dim": 64,
+            "classes": 10
+          },
+          {
+            "control": "normal",
+            "seed": 42,
+            "budget_cycles": 8000000,
+            "plan": [
+              256,
+              1,
+              16,
+              1
+            ],
+            "ok": true,
+            "train": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 26543,
+              "dram_row_acts": 118,
+              "dram_read_beats": 3485,
+              "dram_write_beats": 230
+            },
+            "infer": {
+              "done": true,
+              "err": false,
+              "timeout": false,
+              "cycles": 26346,
+              "dram_row_acts": 84,
+              "dram_read_beats": 2062,
+              "dram_write_beats": 8
+            },
+            "accuracy": 0.0,
+            "predictions_sha256": "aed2a49d096fa84c62a63ac9e65e10fcb2509ad207e1cec11bdf69f86bc77a6d",
+            "weights_changed": true,
+            "dim": 256,
+            "classes": 10
+          }
+        ]
+      },
+      "failed_runs": 0,
+      "train_cycles_8M": 3755775,
+      "infer_cycles_8M": 2436618.6666666665,
+      "train_cycles_32M": 17368282.666666668,
+      "infer_cycles_32M": 2436924
+    }
+  ],
+  "ranking": [
+    "sol",
+    "luna",
+    "terra",
+    "baseline"
+  ]
+}

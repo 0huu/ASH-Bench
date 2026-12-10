@@ -1,0 +1,19 @@
+{
+  "models": {
+    "luna": "gpt-6-luna",
+    "terra": "gpt-6.1-terra",
+    "sol": "gpt-6.2-sol"
+  },
+  "protocol": "cycle_budget_codesign_pilot_NOT_physical_score",
+  "train_cycle_budgets": [
+    2000000,
+    8000000,
+    32000000
+  ],
+  "infer_cycle_cap": 8000000,
+  "clock_ns_assumption": 10,
+  "public_seed": 1001,
+  "development_feedback_limit": 2,
+  "task_sha256": "73ec233749c3c9400903f81076461c624c0514ce1192d97ee0a13f302610accb",
+  "physical_signoff": false
+}
