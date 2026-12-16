@@ -1,0 +1,53 @@
+{
+  "frozen_at_utc": "2026-12-04T11:36:36.739352+00:00",
+  "protocol": {
+    "models": {
+      "luna": "gpt-6-luna",
+      "terra": "gpt-6.1-terra",
+      "sol": "gpt-6.2-sol"
+    },
+    "protocol": "cycle_budget_codesign_pilot_NOT_physical_score",
+    "train_cycle_budgets": [
+      2000000,
+      8000000,
+      32000000
+    ],
+    "infer_cycle_cap": 8000000,
+    "clock_ns_assumption": 10,
+    "public_seed": 1001,
+    "development_feedback_limit": 2,
+    "task_sha256": "73ec233749c3c9400903f81076461c624c0514ce1192d97ee0a13f302610accb",
+    "physical_signoff": false
+  },
+  "sources": {
+    "baseline": {
+      "chip_core.v": "f368e1fe0fec3a2ca3724ebcbd581994ca139618a120f95afdd1b69a5b7df34c",
+      "kernel.c": "d7c3b6d7e5d4c082ab094bd68baeec278aa896c3a90aad258cc51ce08659de86",
+      "plan.py": "64ac9602d098fb9dd6e38a24c0803347879ecd272b46287d17bf7cfe18ae1701"
+    },
+    "luna": {
+      "DESIGN.md": "898521b04cc85e847c007c08119d1a734f45ee845082a181d6fac8938fa6f5d1",
+      "chip_core.v": "ad0ecd43d877abf3ea0c3a25d411144009c5ed95351975c7d8eb1101c3e952c5",
+      "kernel.c": "47a72a6896b380d705bc39571c26d34be06067c7090182e4a38c547b72f58aac",
+      "plan.py": "a40a7a49705476485327b7c16acb5dc2a79b19a672d2fa885af507f6b1d5e629"
+    },
+    "terra": {
+      "DESIGN.md": "a510405b758d9e2dfda8c696b00097143099cae0b027260a2117d068c8307357",
+      "chip_core.v": "5a52229b30f17941cfd9d1c42b8988cc1b6d00d727b6559c47cca69975cba911",
+      "kernel.c": "046f39cede9e0f8c844ce7d7e89b1867ccc13ae82aef1c8f60f83fe819316e04",
+      "plan.py": "3b39ca21dde8a7dfebccfbcab30932cd553ff0e7b81fc57a6f0e29ad2880b6a5"
+    },
+    "sol": {
+      "DESIGN.md": "1da5c299e7ded69878557145b8689a5341a1b7352693edc2182b21d37d471d2a",
+      "chip_core.v": "07ffc9679cb768ca7843fe50c13993aa2dbafabe8289ef4d3e060cc5e7b9e91a",
+      "kernel.c": "b65ccb1aa5455c2a7d515e5dad21fb0dddb772630db945a6176fb30996ccd3fa",
+      "plan.py": "235daaa7d6b6140786b182f31d641b8f9c8a210a3edc32771d8ffd9909d8a2c8"
+    }
+  },
+  "judge_sha256": "3711f3fd60cef50f3575402131226f589b28936c192f380a79a230cda61ed681",
+  "hidden_seeds": [
+    239483610,
+    1684472814,
+    1192023513
+  ]
+}
